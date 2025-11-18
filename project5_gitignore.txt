@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Upload folder
+uploads/
+*.jpg
+*.jpeg
+*.png
+
+# Models
+models/
+*.h5
+*.keras
+*.pb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# React Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+.coverage
+.pytest_cache/
